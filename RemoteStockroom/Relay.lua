@@ -1,3 +1,5 @@
+-- This script is installed on remote locations to syncronize with the main server. Connect all with wired modems.
+
 local VERSION = "1.89.4"
 local SERVICE_TYPE = "CHANGEME"
 local SERVER_HOST = "CHANGEME" -- Must match server HOSTNAME
