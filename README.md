@@ -1,6 +1,4 @@
-Here are some computercraft: tweaked 1.89.2 scripts.
-
-Made for tekkit 2 modpack, works on other mods too.
+Here are some computercraft: tweaked 1.89.2 scripts made for tekkit 2 modpack, works on other mods.
 
 
 
@@ -12,9 +10,18 @@ Inventory Manager:
 - Connect relays on different locations and wirelessly syncronize with main server.
 
 
+
 Tools/Directinv.lua:
 - Transfers items from left inventory directly to inventory.
 - Bind a introspection module and right click on manipulator on right.
 
-Tools/AdvTransfer.lua
+Tools/AdvCrafter.lua
+- Transfers items from input to output with count, slots and different rows.
+- Can be used for crafting, smelting and other automatic mass transfers.
+- Peripheral view with search option.
+- settings for zoom and transfer time.
+- Liquid support coming soon.
 
+Tools/ltransfer.lua
+- Transfers liquid from right side to left side
+- use ltransfer.lua (amount) (liquid name).
