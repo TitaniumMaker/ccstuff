@@ -1,3 +1,6 @@
+-- Main server. Connect everything with wired modem, add advanced monitor and manipulator with bound introspection module for chat requests (type: R {amount} {item})
+-- Tip: place a private ender chest with same color code next to the servers and set this as output then use directinv.lua to transfer directly to inventory.
+
 local VERSION = "1.89.4"
 local SERVICE_TYPE = "CHANGEME"
 local HOSTNAME = "CHANGEME"
