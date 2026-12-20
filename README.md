@@ -3,8 +3,8 @@ Here are some computercraft: tweaked 1.89.2 scripts made for tekkit 2 modpack, w
 
 
 Inventory Manager:
-- PC and monitor Touchscreen inventory manager with custom names, multiple sources, request 1 and dedicated request tab, kits, favorites, wireless relays, chat requests,
-  Colored tabs, Network manager, auto peripheral, search option, logs and debug.
+- PC and monitor Touchscreen inventory manager with Custom names, Multiple sources, Request 1 and Dedicated request tab, Kits, Favorites, Wireless relays, Chat requests,
+  Colored tabs, Network manager, Auto peripheral discovery, Search option, Logs and Debug.
 - Items with same name but different meta or damage are displayed as item 1, item 2.
 - Support for pocket PC.
 - Connect relays on different locations and wirelessly syncronize with main server.
