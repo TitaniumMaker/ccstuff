@@ -7,7 +7,7 @@ Inventory Manager:
   Colored tabs, Network manager, Auto peripheral discovery, Search option, Logs and Debug.
 - Items with same name but different meta or damage are displayed as item 1, item 2.
 - Support for pocket PC.
-- Connect relays on different locations and wirelessly syncronize with main server.
+- Connect relays on different locations and wirelessly syncronize all items/peripherals with main server automaticly
 
 
 
