@@ -1,3 +1,5 @@
+-- Client for pocket computer. connects to main server, saves items to file and sends requests. might be slow, better use chat request with directinv.
+
 local PROTOCOL = "CHANGEME"
 local HOSTNAME = "CHANGEME"
 local SETTINGS_FILE = "settings"
