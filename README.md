@@ -11,7 +11,7 @@ Inventory Manager:
 
 
 
-Tools/Directinv.lua:
+Tools/Directinv.lua
 - Transfers items from left inventory directly to inventory.
 - Bind a introspection module and right click on manipulator on right.
 
