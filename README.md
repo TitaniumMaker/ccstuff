@@ -2,7 +2,7 @@ Here are some computercraft: tweaked 1.89.2 scripts made for tekkit 2 modpack, w
 
 
 
-Inventory Manager:
+RemoteStockroom:
 - PC and monitor Touchscreen inventory manager with Custom names, Multiple sources, Request 1 and Dedicated request tab, Kits, Favorites, Wireless relays, Chat requests,
   Colored tabs, Network manager, Auto peripheral discovery, Search option, Logs and Debug.
 - Items with same name but different meta or damage are displayed as item 1, item 2.
