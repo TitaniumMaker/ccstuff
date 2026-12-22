@@ -18,7 +18,7 @@ Tools/Directinv.lua
 Tools/AdvCrafter.lua
 - Transfers items from input to output with count, slots and different rows.
 - Can be used for crafting, smelting and other automatic mass transfers.
-- Peripheral view with search option.
+- Peripheral view with advanced search option.
 - settings for zoom and transfer time.
 - Liquid support.
 
