@@ -20,7 +20,7 @@ Tools/AdvCrafter.lua
 - Can be used for crafting, smelting and other automatic mass transfers.
 - Peripheral view with search option.
 - settings for zoom and transfer time.
-- Liquid support coming soon.
+- Liquid support.
 
 Tools/ltransfer.lua
 - Transfers liquid from right side to left side
