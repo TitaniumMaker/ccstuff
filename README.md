@@ -20,7 +20,7 @@ Tools/AdvCrafter.lua
 - Can be used for crafting, smelting and other automatic mass transfers.
 - Peripheral view with advanced search option and custom peripheral names/colors.
 - Custom names for liquids and items.
----  Editing while cycles are running might be slow. Terminate and pause trough config if stuck.
+( Editing while cycles are running might be slow. Terminate and pause trough config if stuck )
 
 Tools/ltransfer.lua
 - Transfers liquid from right side to left side
