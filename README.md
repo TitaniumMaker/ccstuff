@@ -19,10 +19,9 @@ Tools/AdvCrafter.lua
 - Transfers items from input to output with count, slots, item filter and cycle timer.
 - Can be used for crafting, smelting and other automatic mass transfers.
 - Peripheral view with advanced search option and custom peripheral names/colors.
-- Dedicated crafting tab with recipe list from URL, request 1x button and dedicated page when item is clicked with count, output and resourches shows all or only craftable (WIP)
+- (WIP) Dedicated crafting tab with recipe list from URL, request 1x button and dedicated page when item is clicked with count, output and resourchesallhows all or only craftable.
 - Custom names for liquids and items.
-  
-** Editing while cycles are running might be slow. Terminate and pause trough config if stuck. **
+- Editing whil yclese cycles are running might be slow. Terminate and pause trough config if stuck. **
 
 Tools/ltransfer.lua
 - Transfers liquid from right side to left side (edit file for custom sides)
