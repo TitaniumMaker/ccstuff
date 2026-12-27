@@ -21,7 +21,7 @@ Tools/AdvCrafter.lua
 - Peripheral view with advanced search option and custom peripheral names/colors.
 - (WIP) Dedicated crafting tab with recipe list from URL, request 1x button and dedicated page when item is clicked with count, output and resourchesallhows all or only craftable.
 - Custom names for liquids and items.
-- Editing whil yclese cycles are running might be slow. Terminate and pause trough config if stuck. **
+- Editing while cycles are running might be slow. Terminate and pause trough config if stuck. **
 
 Tools/ltransfer.lua
 - Transfers liquid from right side to left side (edit file for custom sides)
